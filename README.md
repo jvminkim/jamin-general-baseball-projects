@@ -15,6 +15,18 @@ Shared baseball code used across my projects.
 
 `helpers()` reads the Postgres password from the `PGPASSWORD` environment variable. You can also pass it: `helpers(password="...")`.
 
+Set it once on each computer, then restart the terminal and Positron:
+
+```
+# Mac
+echo 'export PGPASSWORD="your-password"' >> ~/.zshrc
+
+# Windows
+setx PGPASSWORD "your-password"
+```
+
+If a notebook on the Mac still can't see it, pass the password to `helpers()` instead.
+
 ## Stuff models
 
 These live in their own repos and are ignored here:
